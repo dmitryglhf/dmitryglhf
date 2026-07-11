@@ -4,7 +4,7 @@
 
 ### About
 
-Exploring multi-agent systems, with a soft spot for systems programming.
+Exploring multi-agent systems, with a focus on systems programming.
 
 ### Writing
 - Automating Machine Learning with AI Agents · [EN](https://dev.to/enorth/automating-machine-learning-with-ai-agents-1i5c) · [RU](https://habr.com/ru/articles/972686/)
